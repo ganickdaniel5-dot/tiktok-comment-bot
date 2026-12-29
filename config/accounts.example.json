@@ -1,0 +1,22 @@
+[
+  {
+    "account_id": "acc_01",
+    "platform": "tiktok",
+    "gologin_profile_id": "HIER_SPAETER_EINTRAGEN",
+    "proxy": "http://user:pass@ip:port",
+    "active_hours": {
+      "start": 9,
+      "end": 22
+    },
+    "daily_limit": 20,
+    "delay_seconds": {
+      "min": 60,
+      "max": 180
+    },
+    "comment_templates": [
+      "{Richtig gut|Stark|Super} {erklärt|gemacht|auf den Punkt gebracht}!",
+      "{Hab ich|Kenne ich} {auch so|genauso} erlebt.",
+      "{Spannender|Guter} Punkt, {danke dafür|sehe ich ähnlich}!"
+    ]
+  }
+]

@@ -1,0 +1,7 @@
+venv/
+config/accounts.json
+data/state.json
+logs/
+__pycache__/
+*.pyc
+.DS_Store
