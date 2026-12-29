@@ -5,7 +5,7 @@ Dieses Repository laeuft komplett lokal auf deinem Rechner und verbindet sich ue
 ## Schnellstart (Terminal-Kommandos)
 
 ### macOS
-    git clone <HIER_DEINE_REPO_URL_EINTRAGEN>
+    git clone https://github.com/ganickdaniel5-dot/tiktok-comment-bot.git
     cd tiktok-comment-bot
     chmod +x setup_mac.command
     ./setup_mac.command
@@ -13,7 +13,7 @@ Dieses Repository laeuft komplett lokal auf deinem Rechner und verbindet sich ue
     python3 main.py
 
 ### Windows (CMD)
-    git clone <HIER_DEINE_REPO_URL_EINTRAGEN>
+    git clone https://github.com/ganickdaniel5-dot/tiktok-comment-bot.git
     cd tiktok-comment-bot
     setup_win.bat
     venv\Scripts\activate.bat
